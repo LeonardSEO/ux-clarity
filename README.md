@@ -1,7 +1,7 @@
 # UX Clarity
 
 [![Validate skill](https://github.com/LeonardSEO/ux-clarity/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/LeonardSEO/ux-clarity/actions/workflows/validate.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-12675b.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-12675b.svg)](LICENSE)
 [![Agent skill](https://img.shields.io/badge/agent_skill-SKILL.md-253754.svg)](SKILL.md)
 
 **Help coding agents spot where users get stuck and make the smallest change that helps.** UX Clarity reviews navigation, labels and task flows in websites and apps. It works with Codex, Claude Code and other agents that support `SKILL.md`.
@@ -120,4 +120,4 @@ To contribute, [open an issue](https://github.com/LeonardSEO/ux-clarity/issues) 
 
 UX Clarity draws on [Design with Intent](https://github.com/ghaida/intent), [Uxcel Lab](https://github.com/Uxcel-Lab/product-skills), [Wondel.ai](https://github.com/wondelai/skills) and [Impeccable](https://github.com/pbakaus/impeccable). The [source notes](references/source-notes.md) document the individual contributions, adaptations and upstream licenses.
 
-Released under the [MIT License](LICENSE).
+Released under the [MITNC-1.0 License](LICENSE).
